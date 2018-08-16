@@ -1,3 +1,12 @@
+## Prereq
+
+You must use the development version of bookdown and the package **rstudioapi**. Install with the following code: 
+
+```
+devtools::install_github('rstudio/rstudioapi')
+devtools::install_github('rstudio/bookdown')
+```
+
 ## Bookdown Configurations
  - `book.bib` is for our book/article citations 
  - `packages.bib` is for our R package citations
