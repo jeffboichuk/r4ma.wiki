@@ -1,12 +1,8 @@
 This page is a working document meant to freely capture ideas, considerations, and goals for the outline of the book. 
 
 **Target Audience**: 
- - Classroom Textbook; give theory+real life examples of quantitative marketing for later use in industry
- - Senior Business Analyst; provide a handbook of ideas and methods to implement at one's own company
-
-**Distribution**: 
- - Online website
- - O'Reilly Publication?
+ - *Students* - a classroom textbook giving theory + real life examples of quantitative marketing
+ - *Senior Business Analyst* - a handbook of ideas and methods to implement at one's own company
 
 ## Book Structure
 ~10 chapters which build into 3 sections. At a high level: 
