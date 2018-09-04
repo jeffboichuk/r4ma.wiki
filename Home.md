@@ -13,13 +13,13 @@ devtools::install_github('rstudio/bookdown')
 3. Review file diffs and commit
 4. Review at https://jeffboichuk.github.io/r4ma/
 
+## Helpful Functions
+ - `bookdown::serve_book()` makes it easy to live-preview HTML book pages
+ - `bookdown::preview_chapter('01-marketing.Rmd')` function to render a single chapter instead of the whole book 
+
 ## Bookdown Configurations
  - `book.bib` is for our book/article citations 
  - `packages.bib` is for our R package citations
-
-## Helpful Functions
- - `preview_chapter()` function to render a single chapter instead of the whole book 
- - `serve_book()` makes it easy to live-preview HTML book pages: 
 
 ## Resources
  - **R4DS Source Code**: https://github.com/hadley/r4ds
