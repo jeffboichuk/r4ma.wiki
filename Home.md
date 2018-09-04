@@ -7,6 +7,12 @@ devtools::install_github('rstudio/rstudioapi')
 devtools::install_github('rstudio/bookdown')
 ```
 
+## Steps to Edit
+1. Modify the `.Rmd` files
+2. Run `bookdown::serve_book()`. View the content in the "Viewer Pane" or in your browser
+3. Review file diffs and commit
+4. Review at https://jeffboichuk.github.io/r4ma/
+
 ## Bookdown Configurations
  - `book.bib` is for our book/article citations 
  - `packages.bib` is for our R package citations
