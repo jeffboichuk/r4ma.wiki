@@ -35,9 +35,15 @@ This page is a working document meant to freely capture ideas, considerations, a
 > 3. Data Viz (typical plots in marketing)  
 >   - Intro, First Steps, Aesthetics (including geoms), Facets (using products), Chart Types (compare/contrast, common)
 > 4. Transformation (tidy data format - principles & why) 
- - Almost verbatim (pull from complete journey dataset), `select_all`, `everything()`
- - Talk about Excel IF -> `ifelse()`, VLOOKUP -> `left_join`, COUNTIF/SUMIF/PIVOT TABLE -> `group_by` + `summarize`
-> 5. Relational Data   
+>   - Almost verbatim (pull from complete journey dataset), `select_all`, `everything()`
+>   - Talk about Excel IF -> `ifelse()`, VLOOKUP -> `left_join`, COUNTIF/SUMIF/PIVOT TABLE -> `group_by` + `summarize`
+>   - Talk about functions? (inspiration from NPV calculation) 
+> 5. Data Management/Relational Data/Tibbles/Tidy (maybe use Euromonitor)
+>   - How to store the data (what is a row and what is a column)
+>   - Maintaining data integrity
+>   - Pick sample database, a figure for keys (VLOOKUP again), Entity-Relationship Diagram 
+>   - Duplicate handling, `left_join`, `anti_join`
+>   - Spread and Gather
 > 6. The Measures of Marketing  
 >   - Net Promoter Score (Likert Scale, Distributionally, Mean, Top 2 Box)
 >   - Customer Lifetime Value
