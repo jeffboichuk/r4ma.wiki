@@ -39,7 +39,7 @@ This page is a working document meant to freely capture ideas, considerations, a
 >   - Net Promoter Score (Likert Scale, Distributionally, Mean, Top 2 Box)
 >   - Customer Lifetime Value
 >   - Customer Satisfaction/Customer Delight
->   - Others? Consult AMA dictionary for more?
+>   - Others? Consult [AMA dictionary](marketing-dictionary.org) for more?
 
 ***
 
