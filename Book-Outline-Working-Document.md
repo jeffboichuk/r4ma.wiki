@@ -33,7 +33,10 @@ This page is a working document meant to freely capture ideas, considerations, a
 **SECTION 2** (Theme: Building foundations of R programming)
   
 > 3. Data Viz (typical plots in marketing)  
-> 4. Transformation (tidy data format - principles & why)  
+>   - Intro, First Steps, Aesthetics (including geoms), Facets (using products), Chart Types (compare/contrast, common)
+> 4. Transformation (tidy data format - principles & why) 
+ - Almost verbatim (pull from complete journey dataset), `select_all`, `everything()`
+ - Talk about Excel IF -> `ifelse()`, VLOOKUP -> `left_join`, COUNTIF/SUMIF/PIVOT TABLE -> `group_by` + `summarize`
 > 5. Relational Data   
 > 6. The Measures of Marketing  
 >   - Net Promoter Score (Likert Scale, Distributionally, Mean, Top 2 Box)
